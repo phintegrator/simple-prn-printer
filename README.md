@@ -2,7 +2,7 @@
 
 Minimal VB.NET WinForms app that sends a selected `.prn` file as raw bytes to a selected Windows printer. No database, no polling, no templates.
 
-The UI is custom-drawn to look modern (flat cards, gradient header, rounded corners, Segoe MDL2 icons) with **no third-party dependencies** — it runs out of the box without DevExpress or any paid control library.
+The UI is custom-drawn to look modern: flat cards, gradient header, rounded corners and Segoe MDL2 icons, with no third-party dependencies.
 
 ## Build & run
 
@@ -48,5 +48,3 @@ The file is sent with data type `RAW` via the Windows spooler (`OpenPrinter` / `
 | `UiControls.vb` | Custom-drawn controls: header, cards, buttons, dropdown, drop zone, status banner |
 | `RawPrinterHelper.vb` | Raw spooler printing helper |
 | `Settings.vb` | Last printer/file/folder persistence |
-
-> To use real DevExpress controls instead, a DevExpress NuGet feed/license is required on the machine; the app currently avoids that dependency on purpose.
