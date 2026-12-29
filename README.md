@@ -5,11 +5,20 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-WinForms-4F46E5)
 ![Print mode](https://img.shields.io/badge/Print-RAW%20spooler-059669)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Download latest release](https://img.shields.io/github/v/release/phintegrator/simple-prn-printer?label=download%20latest&logo=github)](https://github.com/phintegrator/simple-prn-printer/releases/latest)
 ![Last commit](https://img.shields.io/github/last-commit/phintegrator/simple-prn-printer)
 
 Minimal VB.NET WinForms app that sends a selected `.prn` file as raw bytes to a selected Windows printer. No database, no polling, no templates.
 
 The UI is custom-drawn to look modern: flat cards, gradient header, rounded corners and Segoe MDL2 icons, with no third-party dependencies.
+
+## Download
+
+Grab the latest build from the [Releases page](https://github.com/phintegrator/simple-prn-printer/releases/latest). Each release attaches:
+
+- a **self-contained** single-exe build (extract and run, no .NET install needed)
+- a small **framework-dependent** build (requires the .NET 9 Desktop Runtime)
 
 ## Build & run
 
@@ -55,3 +64,7 @@ The file is sent with data type `RAW` via the Windows spooler (`OpenPrinter` / `
 | `UiControls.vb` | Custom-drawn controls: header, cards, buttons, dropdown, drop zone, status banner |
 | `RawPrinterHelper.vb` | Raw spooler printing helper |
 | `Settings.vb` | Last printer/file/folder persistence |
+
+## License
+
+[MIT](LICENSE) © 2026 phintegrator
