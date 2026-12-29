@@ -1,5 +1,12 @@
 # Simple PRN Printer
 
+![.NET 9](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?logo=visualbasic&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&logoColor=white)
+![UI](https://img.shields.io/badge/UI-WinForms-4F46E5)
+![Print mode](https://img.shields.io/badge/Print-RAW%20spooler-059669)
+![Last commit](https://img.shields.io/github/last-commit/phintegrator/simple-prn-printer)
+
 Minimal VB.NET WinForms app that sends a selected `.prn` file as raw bytes to a selected Windows printer. No database, no polling, no templates.
 
 The UI is custom-drawn to look modern: flat cards, gradient header, rounded corners and Segoe MDL2 icons, with no third-party dependencies.
